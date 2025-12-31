@@ -69,62 +69,56 @@ export default function Support() {
         <Navigation />
       </header>
       {/* Main Content */}
-      <main className="max-w-7xl mx-auto px-6 py-12 lg:py-16">
+      <main className=" py-12 lg:py-16">
         {/* Customer Support Heading */}
-        <h1 className="text-4xl lg:text-5xl font-bold text-center text-gray-900 mb-16">
+        <h1 className="text-4xl lg:text-5xl font-bold text-center text-[#404040] mb-16 font-epilogue">
           Customer Support
         </h1>
 
         {/* Get Help Section */}
         <div className="max-w-3xl mx-auto text-center mb-16">
-          <h2 className="text-3xl font-bold text-gray-900 mb-6">Get Help</h2>
-          <p className="text-lg text-gray-700 mb-8">
+          <h2 className="text-[25px] font-medium text-gray-900 mb-6">
+            Get Help
+          </h2>
+          <p className="text-[20px]  font-bold text-gray-700 mb-8">
             Support for charging, billing, accounts, and station issues.
           </p>
 
-          <div className="space-y-3 text-gray-600">
+          <div className="space-y-3 text-[20px] text-gray-600">
             <p>Support Center: [Insert URL]</p>
             <p>Email: [Insert Email]</p>
             <p>Phone: [Insert Phone]</p>
             <p>Hours: [Insert Hours]</p>
           </div>
 
-          <p className="text-sm text-gray-600 mt-8">
+          <p className="text-[20px] text-gray-600 mt-8">
             Safety First: If a station is unsafe, step away and contact local
             emergency services.
           </p>
         </div>
 
         {/* Get in Touch Section */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start max-w-6xl mx-auto mt-20">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start bg-[#F6F6F6] rounded-2xl  shadow-lg  mt-20">
           {/* Left Side - Image */}
-          <div className="relative h-[400px] lg:h-[600px] rounded-2xl overflow-hidden shadow-xl">
+          <div className="relative h-[400px] lg:h-[650px]  overflow-hidden shadow-xl">
             <img
-              src="/"
+              src="/images/support.jpg"
               alt="Customer support representative"
               className="w-full h-full object-cover"
             />
           </div>
 
           {/* Right Side - Form */}
-          <div className="bg-gray-50 rounded-2xl p-8 lg:p-10 shadow-lg">
-            <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Get In Touch
-            </h2>
-            <p className="text-gray-600 mb-8">
+          <div className=" px-8 lg:px-10 py-10 text-[#484848]">
+            <h2 className="text-3xl font-medium  mb-4">Get In Touch</h2>
+            <p className=" mb-8 text-bold">
               Drop us a message, and one of our experts will be in touch with
               you shortly
             </p>
 
-            <form onSubmit={handleSubmit} className="space-y-6">
+            <form onSubmit={handleSubmit} className="space-y-3">
               {/* First Name */}
-              <div>
-                <label
-                  htmlFor="firstName"
-                  className="block text-sm text-gray-600 mb-2"
-                >
-                  First Name <span className="text-red-500">*</span>
-                </label>
+              <div className="relative">
                 <input
                   type="text"
                   id="firstName"
@@ -132,18 +126,17 @@ export default function Support() {
                   value={formData.firstName}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 bg-white border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
+                  className="w-full px-0 py-3 bg-transparent text-gray-300 border-b border-[#C1C1C1] focus:outline-none focus:border-gray-400 transition"
                 />
+                {!formData.firstName && (
+                  <span className="absolute left-0 top-3 text-gray-400 pointer-events-none select-none">
+                    First Name <span className="text-red-500">*</span>
+                  </span>
+                )}
               </div>
 
               {/* Last Name */}
-              <div>
-                <label
-                  htmlFor="lastName"
-                  className="block text-sm text-gray-600 mb-2"
-                >
-                  Last Name <span className="text-red-500">*</span>
-                </label>
+              <div className="relative">
                 <input
                   type="text"
                   id="lastName"
@@ -151,18 +144,17 @@ export default function Support() {
                   value={formData.lastName}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 bg-white border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
+                  className="w-full px-0 py-3 bg-transparent text-gray-300 border-b border-[#C1C1C1] focus:outline-none focus:border-gray-400 transition"
                 />
+                {!formData.lastName && (
+                  <span className="absolute left-0 top-3 text-gray-400 pointer-events-none select-none">
+                    Last Name <span className="text-red-500">*</span>
+                  </span>
+                )}
               </div>
 
               {/* Phone Number */}
-              <div>
-                <label
-                  htmlFor="phone"
-                  className="block text-sm text-gray-600 mb-2"
-                >
-                  Phone Number <span className="text-red-500">*</span>
-                </label>
+              <div className="relative">
                 <input
                   type="tel"
                   id="phone"
@@ -170,18 +162,17 @@ export default function Support() {
                   value={formData.phone}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 bg-white border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
+                  className="w-full px-0 py-3 bg-transparent text-gray-300 border-b border-[#C1C1C1] focus:outline-none focus:border-gray-400 transition"
                 />
+                {!formData.phone && (
+                  <span className="absolute left-0 top-3 text-gray-400 pointer-events-none select-none">
+                    Phone Number <span className="text-red-500">*</span>
+                  </span>
+                )}
               </div>
 
               {/* Email */}
-              <div>
-                <label
-                  htmlFor="email"
-                  className="block text-sm text-gray-600 mb-2"
-                >
-                  Email <span className="text-red-500">*</span>
-                </label>
+              <div className="relative">
                 <input
                   type="email"
                   id="email"
@@ -189,18 +180,17 @@ export default function Support() {
                   value={formData.email}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 bg-white border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
+                  className="w-full px-0 py-3 bg-transparent text-gray-300 border-b border-[#C1C1C1] focus:outline-none focus:border-gray-400 transition"
                 />
+                {!formData.email && (
+                  <span className="absolute left-0 top-3 text-gray-400 pointer-events-none select-none">
+                    Email <span className="text-red-500">*</span>
+                  </span>
+                )}
               </div>
 
               {/* Message */}
-              <div>
-                <label
-                  htmlFor="message"
-                  className="block text-sm text-gray-600 mb-2"
-                >
-                  How can we help you? <span className="text-red-500">*</span>
-                </label>
+              <div className="relative">
                 <textarea
                   id="message"
                   name="message"
@@ -208,15 +198,20 @@ export default function Support() {
                   onChange={handleChange}
                   required
                   rows={4}
-                  className="w-full px-4 py-3 bg-white border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition resize-none"
+                  className="w-full px-0 py-3 bg-transparent text-gray-300 border-b border-[#C1C1C1] focus:outline-none focus:border-gray-400 transition resize-none"
                 />
+                {!formData.message && (
+                  <span className="absolute left-0 top-3 text-gray-400 pointer-events-none select-none">
+                    Message <span className="text-red-500">*</span>
+                  </span>
+                )}
               </div>
 
               {/* Submit Button */}
               <button
                 type="submit"
                 disabled={formStatus === 'submitting'}
-                className="w-full bg-[#5B5FED] hover:bg-[#4B4FDD] text-white px-8 py-4 rounded-full font-semibold text-base transition flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed shadow-lg"
+                className="bg-[#4444DC] hover:bg-[#4444DC]/80 text-white px-20 py-4 rounded-full font-semibold text-base transition flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed shadow-lg"
               >
                 {formStatus === 'submitting' ? 'Sending...' : 'Send'}
                 <svg

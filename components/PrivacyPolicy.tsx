@@ -3,7 +3,7 @@ import Navigation from './Navigation';
 
 export default function PrivacyPolicy() {
   return (
-    <div className="min-h-screen bg-white z-50">
+    <div className="min-h-screen  z-50">
       {/* Header with gradient background */}
       <header
         className="relative overflow-visible"
@@ -16,132 +16,159 @@ export default function PrivacyPolicy() {
       </header>
 
       {/* Main Content */}
-      <main className="max-w-4xl mx-auto px-8 py-16 z-0">
+      <main className="max-w-7xl mx-auto px-8 py-16 z-0">
         <h1
-          className="text-4xl font-bold text-center mb-16"
-          style={{ color: '#1a1a1a' }}
+          className="text-5xl font-bold text-center mb-16 font-epilogue"
+          style={{ color: '#484848' }}
         >
           Privacy Policy
         </h1>
 
         {/* Overview Section */}
         <section className="mb-12">
-          <h2 className="text-xl font-bold mb-3" style={{ color: '#1a1a1a' }}>
+          <h2
+            className="text-4xl font-medium mb-3"
+            style={{ color: '#484848' }}
+          >
             Overview
           </h2>
-          <p className="text-sm leading-relaxed" style={{ color: '#4a4a4a' }}>
-            NXGEN values your privacy and is committed to protecting personal
+          <p
+            className="text-[22px] leading-relaxed"
+            style={{ color: '#4a4a4a' }}
+          >
+            NXGEN respects your privacy and is committed to protecting personal
             information with transparency, accountability, and security. This
-            Privacy Policy explains how we collect, use, share, and protect your
-            information when you interact with our websites, applications,
-            charging infrastructure, and related services. This policy applies
-            to all NXGEN platforms and services, including electric vehicle (EV)
-            applications, EV charging software, and any future products or
-            services operated by NXGEN.
+            Privacy Policy explains how NXGEN collects, uses, stores, and shares
+            personal information when you interact with our websites,
+            applications, charging infrastructure, and related services. This
+            policy applies to all NXGEN platforms and services, including our
+            website, mobile applications, EV charging software, and any future
+            products or services operated by NXGEN.
           </p>
         </section>
 
         {/* Scope and Definitions */}
         <section className="mb-12">
-          <h2 className="text-xl font-bold mb-3" style={{ color: '#1a1a1a' }}>
+          <h2
+            className="text-4xl font-medium  mb-3"
+            style={{ color: '#484848' }}
+          >
             Scope and Definitions
           </h2>
-          <p className="text-sm mb-3" style={{ color: '#4a4a4a' }}>
+          <p
+            className="text-[22px] leading-relaxed"
+            style={{ color: '#4a4a4a' }}
+          >
             For the purposes of this policy:
           </p>
-          <ul className="text-sm space-y-2" style={{ color: '#4a4a4a' }}>
+          <ul className="text-[22px] space-y-2" style={{ color: '#4a4a4a' }}>
             <li className="leading-relaxed">
-              • "NXGEN," "we," "us," or "our" refers to NXGEN as affiliated
+              • “NXGEN,” “we,” “us,” or “our” refers to NXGEN and its affiliated
               entities.
             </li>
             <li className="leading-relaxed">
-              • "Services" refers to NXGEN's EV charging platforms, software,
+              • “Services” refers to NXGEN's EV charging platforms, software,
               websites, mobile applications, and related operational tools.
             </li>
             <li className="leading-relaxed">
-              • "You" or "User" refers to any individual or entity using NXGEN
-              services, including drivers, property operators, and site
-              visitors.
+              • “You” or “User” refers to any individual or entity using NXGEN
+              services, including drivers, property operators, partners, and
+              website visitors.
             </li>
           </ul>
         </section>
 
         {/* NXGEN's Role */}
         <section className="mb-12">
-          <h2 className="text-xl font-bold mb-3" style={{ color: '#1a1a1a' }}>
+          <h2
+            className="text-4xl font-medium  mb-3"
+            style={{ color: '#484848' }}
+          >
             NXGEN's Role
           </h2>
           <p
-            className="text-sm leading-relaxed mb-3"
+            className="text-[22px] leading-relaxed mb-3"
             style={{ color: '#4a4a4a' }}
           >
             NXGEN acts as a data controller for personal information collected
             directly through our platforms and as a data processor where we
             operate charging services on behalf of site owners or partners.
-          </p>
-          <p className="text-sm leading-relaxed" style={{ color: '#4a4a4a' }}>
-            Information We Collect:
+            <br />
+            Information We Collect
           </p>
         </section>
+      </main>
 
-        {/* Personal Information */}
-        <section className="mb-12">
-          <h2 className="text-xl font-bold mb-3" style={{ color: '#1a1a1a' }}>
-            Personal Information
-          </h2>
-          <h3
-            className="text-base font-semibold mb-4"
-            style={{ color: '#1a1a1a' }}
-          >
-            NXGEN may collect the following categories of information:
-          </h3>
+      {/* Personal Information */}
+      <section
+        className="mb-12 w-full max-w-full px-8 py-16 z-0"
+        style={{ backgroundColor: '#F1F1FF' }}
+      >
+        <h2
+          className="max-w-7xl mx-auto text-4xl font-bold  mb-3"
+          style={{ color: '#484848' }}
+        >
+          Personal Information
+        </h2>
+        <h3
+          className="max-w-7xl mx-auto text-4xl mt-4 font-medium mb-4"
+          style={{ color: '#484848' }}
+        >
+          NXGEN may collect the following categories of information:
+        </h3>
 
-          <div
-            className="grid grid-cols-2 gap-x-8 gap-y-3 text-sm"
-            style={{ color: '#4a4a4a' }}
-          >
-            <div className="space-y-3">
-              <p className="leading-relaxed">
-                • Contact Information (name, email address, phone number)
-              </p>
-              <p className="leading-relaxed">
-                • Account Details (username, credentials, account preferences)
-              </p>
-              <p className="leading-relaxed">
-                • Payment Information (processed securely via compliant
-                third-party payment processors)
-              </p>
-              <p className="leading-relaxed">
-                • Vehicle Information (make, model, year)
-              </p>
-            </div>
-
-            <div className="space-y-3">
-              <p className="leading-relaxed">
-                • Charging Session Data (charger ID, session duration, energy
-                consumed, timestamps)
-              </p>
-              <p className="leading-relaxed">
-                • Location Information (approximate location to enable charger
-                discovery and usage optimization)
-              </p>
-              <p className="leading-relaxed">
-                • Operational Data (IP address, device identifiers, browser
-                type, operating system)
-              </p>
-            </div>
+        <div
+          className="max-w-7xl mx-auto grid grid-cols-2 gap-x-8 gap-y-3 text-[22px]"
+          style={{ color: '#4a4a4a' }}
+        >
+          <div className="space-y-3">
+            <p className="leading-relaxed">
+              • Contact Information (name, email address, phone number)
+            </p>
+            <p className="leading-relaxed">
+              • Account Details (username, credentials, account preferences)
+            </p>
+            <p className="leading-relaxed">
+              • Payment Information (processed securely via compliant
+              third-party payment processors)
+            </p>
+            <p className="leading-relaxed">
+              • Vehicle Information (make, model, year)
+            </p>
           </div>
-        </section>
 
+          <div className="space-y-3">
+            <p className="leading-relaxed">
+              • Charging Session Data (charger ID, session duration, energy
+              consumed, timestamps)
+            </p>
+            <p className="leading-relaxed">
+              • Location Information (approximate location to enable charger
+              discovery and usage optimization)
+            </p>
+            <p className="leading-relaxed">
+              • Operational Data (IP address, device identifiers, browser type,
+              operating system)
+            </p>
+          </div>
+        </div>
+      </section>
+      <main className="max-w-7xl mx-auto px-8 py-16 z-0">
         {/* How We Use Information */}
         <section className="mb-12">
-          <h2 className="text-xl font-bold mb-3" style={{ color: '#1a1a1a' }}>
+          <h2
+            className="text-4xl font-medium  mb-3"
+            style={{ color: '#484848' }}
+          >
             How We Use Information
           </h2>
-          <p className="text-sm mb-3" style={{ color: '#4a4a4a' }}>
+          <p
+            className="text-[22px] leading-relaxed mb-3"
+            style={{ color: '#4a4a4a' }}
+          >
             We use personal information to:
           </p>
-          <ul className="text-sm space-y-2" style={{ color: '#4a4a4a' }}>
+          <ul className="text-[22px] space-y-2" style={{ color: '#4a4a4a' }}>
             <li className="leading-relaxed">
               • Provide and operate NXGEN charging services
             </li>
@@ -169,13 +196,19 @@ export default function PrivacyPolicy() {
 
         {/* How Information is Collected */}
         <section className="mb-12">
-          <h2 className="text-xl font-bold mb-3" style={{ color: '#1a1a1a' }}>
+          <h2
+            className="text-4xl font-medium  mb-3"
+            style={{ color: '#484848' }}
+          >
             How Information is Collected
           </h2>
-          <p className="text-sm mb-3" style={{ color: '#4a4a4a' }}>
+          <p
+            className="text-[22px] leading-relaxed mb-3"
+            style={{ color: '#4a4a4a' }}
+          >
             Information is collected in the following ways:
           </p>
-          <div className="text-sm space-y-2" style={{ color: '#4a4a4a' }}>
+          <div className="text-[22px] space-y-2" style={{ color: '#4a4a4a' }}>
             <p className="leading-relaxed">
               1. Directly from you when you create an account, initiate a
               charging session, or contact NXGEN
@@ -193,16 +226,25 @@ export default function PrivacyPolicy() {
 
         {/* Sharing of Information */}
         <section className="mb-12">
-          <h2 className="text-xl font-bold mb-3" style={{ color: '#1a1a1a' }}>
+          <h2
+            className="text-4xl font-medium  mb-3"
+            style={{ color: '#484848' }}
+          >
             Sharing of Information
           </h2>
-          <p className="text-sm mb-3" style={{ color: '#4a4a4a' }}>
+          <p
+            className="text-[22px] leading-relaxed mb-3"
+            style={{ color: '#4a4a4a' }}
+          >
             NXGEN does not sell personal information.
           </p>
-          <p className="text-sm mb-3" style={{ color: '#4a4a4a' }}>
+          <p
+            className="text-[22px] leading-relaxed mb-3"
+            style={{ color: '#4a4a4a' }}
+          >
             We may share information with:
           </p>
-          <ul className="text-sm space-y-2" style={{ color: '#4a4a4a' }}>
+          <ul className="text-[22px] space-y-2" style={{ color: '#4a4a4a' }}>
             <li className="leading-relaxed">
               • Service providers (hosting, analytics, payment processing,
               communications, marketing)
@@ -224,14 +266,20 @@ export default function PrivacyPolicy() {
 
         {/* Data Security */}
         <section className="mb-12">
-          <h2 className="text-xl font-bold mb-3" style={{ color: '#1a1a1a' }}>
+          <h2
+            className="text-4xl font-medium  mb-3"
+            style={{ color: '#484848' }}
+          >
             Data Security
           </h2>
-          <p className="text-sm mb-3" style={{ color: '#4a4a4a' }}>
+          <p
+            className="text-[22px] leading-relaxed mb-3"
+            style={{ color: '#4a4a4a' }}
+          >
             NXGEN applies administrative, technical, and organizational
             safeguards designed to protect personal information, including:
           </p>
-          <ul className="text-sm space-y-2" style={{ color: '#4a4a4a' }}>
+          <ul className="text-[22px] space-y-2" style={{ color: '#4a4a4a' }}>
             <li className="leading-relaxed">
               • Encrypted data transmission (TLS)
             </li>
@@ -243,7 +291,10 @@ export default function PrivacyPolicy() {
               • Regular security monitoring and risk assessments
             </li>
           </ul>
-          <p className="text-sm mt-3" style={{ color: '#4a4a4a' }}>
+          <p
+            className="text-[22px] leading-relaxed mt-3"
+            style={{ color: '#4a4a4a' }}
+          >
             Payment data is handled exclusively by PCI-compliant third-party
             providers.
           </p>
@@ -251,14 +302,20 @@ export default function PrivacyPolicy() {
 
         {/* Data Storage and Retention */}
         <section className="mb-12">
-          <h2 className="text-xl font-bold mb-3" style={{ color: '#1a1a1a' }}>
+          <h2
+            className="text-4xl font-medium  mb-3"
+            style={{ color: '#484848' }}
+          >
             Data Storage and Retention
           </h2>
-          <p className="text-sm mb-3" style={{ color: '#4a4a4a' }}>
+          <p
+            className="text-[22px] leading-relaxed mb-3"
+            style={{ color: '#4a4a4a' }}
+          >
             Personal information is stored in secure data centers located in the
             United States unless otherwise disclosed.
           </p>
-          <ul className="text-sm space-y-2" style={{ color: '#4a4a4a' }}>
+          <ul className="text-[22px] space-y-2" style={{ color: '#4a4a4a' }}>
             <li className="leading-relaxed">
               • Transaction and billing records are retained as required for
               accounting, legal, and compliance purposes
@@ -272,13 +329,19 @@ export default function PrivacyPolicy() {
 
         {/* Your Privacy Rights */}
         <section className="mb-12">
-          <h2 className="text-xl font-bold mb-3" style={{ color: '#1a1a1a' }}>
+          <h2
+            className="text-4xl font-medium  mb-3"
+            style={{ color: '#484848' }}
+          >
             Your Privacy Rights
           </h2>
-          <p className="text-sm mb-3" style={{ color: '#4a4a4a' }}>
+          <p
+            className="text-[22px] leading-relaxed mb-3"
+            style={{ color: '#4a4a4a' }}
+          >
             Depending on your location, you may have the right to:
           </p>
-          <ul className="text-sm space-y-2" style={{ color: '#4a4a4a' }}>
+          <ul className="text-[22px] space-y-2" style={{ color: '#4a4a4a' }}>
             <li className="leading-relaxed">
               • Access personal information we hold about you
             </li>
@@ -296,7 +359,10 @@ export default function PrivacyPolicy() {
               • Opt out of marketing communications
             </li>
           </ul>
-          <p className="text-sm mt-3" style={{ color: '#4a4a4a' }}>
+          <p
+            className="text-[22px] leading-relaxed mb-3 mt-3"
+            style={{ color: '#4a4a4a' }}
+          >
             Requests can be submitted by contacting us at
             privacy@nxgen[dot].com. We may require identity verification before
             processing requests.
@@ -305,13 +371,19 @@ export default function PrivacyPolicy() {
 
         {/* Cookies and Tracking */}
         <section className="mb-12">
-          <h2 className="text-xl font-bold mb-3" style={{ color: '#1a1a1a' }}>
+          <h2
+            className="text-4xl font-medium  mb-3"
+            style={{ color: '#484848' }}
+          >
             Cookies and Tracking Technologies
           </h2>
-          <p className="text-sm mb-3" style={{ color: '#4a4a4a' }}>
+          <p
+            className="text-[22px] leading-relaxed mt-3 mb-3"
+            style={{ color: '#4a4a4a' }}
+          >
             NXGEN websites and applications may use the following:
           </p>
-          <ul className="text-sm space-y-2" style={{ color: '#4a4a4a' }}>
+          <ul className="text-[22px] space-y-2" style={{ color: '#4a4a4a' }}>
             <li className="leading-relaxed">
               • Cookie: core website functionality
             </li>
@@ -320,7 +392,10 @@ export default function PrivacyPolicy() {
             </li>
             <li className="leading-relaxed">• Improve user experience</li>
           </ul>
-          <p className="text-sm mt-3" style={{ color: '#4a4a4a' }}>
+          <p
+            className="text-[22px] leading-relaxed mb-3 mt-3"
+            style={{ color: '#4a4a4a' }}
+          >
             You can manage cookie preferences through your browser settings,
             though disabling cookies may limit certain features.
           </p>
@@ -328,10 +403,16 @@ export default function PrivacyPolicy() {
 
         {/* Third-Party Links */}
         <section className="mb-12">
-          <h2 className="text-xl font-bold mb-3" style={{ color: '#1a1a1a' }}>
+          <h2
+            className="text-4xl font-medium  mb-3"
+            style={{ color: '#484848' }}
+          >
             Third-Party Links
           </h2>
-          <p className="text-sm" style={{ color: '#4a4a4a' }}>
+          <p
+            className="text-[22px] leading-relaxed mt-3 mb-3"
+            style={{ color: '#4a4a4a' }}
+          >
             NXGEN platforms may contain links to third-party websites or
             services. NXGEN is not responsible for the privacy practices of
             those third parties, and we encourage you to review their policies
@@ -341,10 +422,16 @@ export default function PrivacyPolicy() {
 
         {/* International Users */}
         <section className="mb-12">
-          <h2 className="text-xl font-bold mb-3" style={{ color: '#1a1a1a' }}>
+          <h2
+            className="text-4xl font-medium  mb-3"
+            style={{ color: '#484848' }}
+          >
             International Users
           </h2>
-          <p className="text-sm" style={{ color: '#4a4a4a' }}>
+          <p
+            className="text-[22px] leading-relaxed mt-3 mb-3"
+            style={{ color: '#4a4a4a' }}
+          >
             NXGEN services are operated primarily within North America. If you
             access NXGEN services from outside the United States, you
             acknowledge that your information may be transferred to and
@@ -354,10 +441,16 @@ export default function PrivacyPolicy() {
 
         {/* Updates to This Policy */}
         <section className="mb-12">
-          <h2 className="text-xl font-bold mb-3" style={{ color: '#1a1a1a' }}>
+          <h2
+            className="text-4xl font-medium  mb-3"
+            style={{ color: '#484848' }}
+          >
             Updates to This Policy
           </h2>
-          <p className="text-sm" style={{ color: '#4a4a4a' }}>
+          <p
+            className="text-[22px] leading-relaxed mt-3 mb-3"
+            style={{ color: '#4a4a4a' }}
+          >
             NXGEN may update this Privacy Policy periodically; the most current
             version will always be available on our website, with the "Last
             updated" date noted above.

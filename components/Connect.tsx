@@ -90,17 +90,11 @@ export default function Connect() {
         </p>
 
         {/* Contact Form */}
-        <div className="w-full max-w-3xl bg-white/90 backdrop-blur-sm rounded-2xl shadow-xl p-6 md:p-8 lg:p-10">
+        <div className="w-full max-w-3xl bg-white/80 backdrop-blur-sm rounded-2xl shadow-xl p-6 md:p-8 lg:p-10">
           <form onSubmit={handleSubmit} className="space-y-6">
             {/* First Row - First Name and Last Name */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
               <div>
-                <label
-                  htmlFor="firstName"
-                  className="block text-[#1C1818] text-sm md:text-base font-medium mb-2"
-                >
-                  First Name <span className="text-red-500">*</span>
-                </label>
                 <input
                   type="text"
                   id="firstName"
@@ -108,17 +102,11 @@ export default function Connect() {
                   value={formData.firstName}
                   onChange={handleChange}
                   required
-                  className="w-full bg-white border border-gray-200 rounded-lg px-4 py-3 text-[#1C1818] placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
-                  placeholder="Enter your first name"
+                  className="w-full bg-white border border-gray-200 rounded-lg px-4 py-3 text-[#1C1818] placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition required"
+                  placeholder="First Name *"
                 />
               </div>
               <div>
-                <label
-                  htmlFor="lastName"
-                  className="block text-[#1C1818] text-sm md:text-base font-medium mb-2"
-                >
-                  Last Name <span className="text-red-500">*</span>
-                </label>
                 <input
                   type="text"
                   id="lastName"
@@ -127,7 +115,7 @@ export default function Connect() {
                   onChange={handleChange}
                   required
                   className="w-full bg-white border border-gray-200 rounded-lg px-4 py-3 text-[#1C1818] placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
-                  placeholder="Enter your last name"
+                  placeholder="Last Name *"
                 />
               </div>
             </div>
@@ -135,12 +123,6 @@ export default function Connect() {
             {/* Second Row - Email and Phone Number */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
               <div>
-                <label
-                  htmlFor="email"
-                  className="block text-[#1C1818] text-sm md:text-base font-medium mb-2"
-                >
-                  Email <span className="text-red-500">*</span>
-                </label>
                 <input
                   type="email"
                   id="email"
@@ -149,16 +131,10 @@ export default function Connect() {
                   onChange={handleChange}
                   required
                   className="w-full bg-white border border-gray-200 rounded-lg px-4 py-3 text-[#1C1818] placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
-                  placeholder="Enter your email"
+                  placeholder="Email *"
                 />
               </div>
               <div>
-                <label
-                  htmlFor="phone"
-                  className="block text-[#1C1818] text-sm md:text-base font-medium mb-2"
-                >
-                  Phone Number <span className="text-red-500">*</span>
-                </label>
                 <input
                   type="tel"
                   id="phone"
@@ -167,19 +143,13 @@ export default function Connect() {
                   onChange={handleChange}
                   required
                   className="w-full bg-white border border-gray-200 rounded-lg px-4 py-3 text-[#1C1818] placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
-                  placeholder="Enter your phone number"
+                  placeholder="Phone Number *"
                 />
               </div>
             </div>
 
             {/* Message Field */}
             <div>
-              <label
-                htmlFor="message"
-                className="block text-[#1C1818] text-sm md:text-base font-medium mb-2"
-              >
-                Message
-              </label>
               <textarea
                 id="message"
                 name="message"
@@ -187,7 +157,7 @@ export default function Connect() {
                 onChange={handleChange}
                 rows={5}
                 className="w-full bg-white border border-gray-200 rounded-lg px-4 py-3 text-[#1C1818] placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition resize-none"
-                placeholder="Enter your message"
+                placeholder="Message *"
               />
             </div>
 
@@ -195,7 +165,7 @@ export default function Connect() {
             <button
               type="submit"
               disabled={formStatus === 'submitting'}
-              className="w-full bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white font-semibold py-4 px-6 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl flex items-center justify-center gap-2 text-base md:text-lg disabled:opacity-50 disabled:cursor-not-allowed"
+              className="px-16 bg-[#4444DC] hover:bg-[#4444DC]/60 text-white font-semibold py-4  rounded-full transition-all duration-300 shadow-lg hover:shadow-xl flex items-center justify-center gap-2 text-base md:text-lg  mx-auto disabled:opacity-50 disabled:cursor-not-allowed text-center "
             >
               {formStatus === 'submitting' ? 'Sending...' : 'Send'}
               <svg

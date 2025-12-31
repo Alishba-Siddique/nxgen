@@ -30,31 +30,31 @@ export default function Navigation() {
           <div className="hidden lg:flex items-center gap-6 xl:gap-8 text-[16px]">
             <a
               href="/home"
-              className="text-[#1C1818] font-medium hover:text-white/80 transition"
+              className="text-[#1C1818] font-medium hover:text-[#1C1818]/50 transition"
             >
               Home
             </a>
             <a
               href="/about"
-              className="text-[#1C1818] font-medium hover:text-white/80 transition"
+              className="text-[#1C1818] font-medium hover:text-[#1C1818]/50 transition"
             >
               About Us
             </a>
             <a
               href="/privacy"
-              className="text-[#1C1818] font-medium hover:text-white/80 transition"
+              className="text-[#1C1818] font-medium hover:text-[#1C1818]/50 transition"
             >
               Privacy Policy
             </a>
             <a
               href="/terms"
-              className="text-[#1C1818] font-medium hover:text-white/80 transition"
+              className="text-[#1C1818] font-medium hover:text-[#1C1818]/50 transition"
             >
               Terms of Use
             </a>
             <a
               href="/support"
-              className="text-[#1C1818] font-medium hover:text-white/80 transition"
+              className="text-[#1C1818] font-medium hover:text-[#1C1818]/50 transition"
             >
               Support
             </a>
@@ -71,7 +71,7 @@ export default function Navigation() {
           {/* Mobile Hamburger Button */}
           <button
             onClick={toggleMenu}
-            className="lg:hidden text-white p-2 focus:outline-none"
+            className="lg:hidden text-[#1C1818] p-2 focus:outline-none"
             aria-label="Toggle menu"
           >
             {isMenuOpen ? (
@@ -113,35 +113,35 @@ export default function Navigation() {
               <a
                 href="/home"
                 onClick={() => setIsMenuOpen(false)}
-                className="text-[#1C1818]  font-medium hover:text-white/80 transition py-2"
+                className="text-[#1C1818]  font-medium hover:text-[#1C1818]/50 transition py-2"
               >
                 Home
               </a>
               <a
                 href="/about"
                 onClick={() => setIsMenuOpen(false)}
-                className="text-[#1C1818]  font-medium hover:text-white/80 transition py-2"
+                className="text-[#1C1818]  font-medium hover:text-[#1C1818]/50 transition py-2"
               >
                 About Us
               </a>
               <a
                 href="/privacy"
                 onClick={() => setIsMenuOpen(false)}
-                className="text-[#1C1818]  font-medium hover:text-white/80 transition py-2"
+                className="text-[#1C1818]  font-medium hover:text-[#1C1818]/50 transition py-2"
               >
                 Privacy Policy
               </a>
               <a
                 href="/terms"
                 onClick={() => setIsMenuOpen(false)}
-                className="text-[#1C1818]  font-medium hover:text-white/80 transition py-2"
+                className="text-[#1C1818]  font-medium hover:text-[#1C1818]/50 transition py-2"
               >
                 Terms of Use
               </a>
               <a
                 href="/support"
                 onClick={() => setIsMenuOpen(false)}
-                className="text-[#1C1818]  font-medium hover:text-white/80 transition py-2"
+                className="text-[#1C1818]  font-medium hover:text-[#1C1818]/50 transition py-2"
               >
                 Support
               </a>
